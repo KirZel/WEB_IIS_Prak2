@@ -1,0 +1,80 @@
+<!doctype html>
+{% from "macros.html" import create_table %}
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css')}}">
+  <title>Что-то про аэропорты</title>
+</head>
+<body>
+  <h1>
+    Аэропорты и полёты
+  </h1>
+    <select onchange="showTable(this.value)">
+        <option value="table1">Континеты</option>
+        <option value="table2">Страны</option>
+        <option value="table3">Аэропроты</option>
+        <option value="table4">Пассажиры</option>
+        <option value="table5">Запрос1</option>
+        <option value="table6">Запрос2</option>
+        <option value="table7">Запрос3</option>
+        <option value="table8">Запрос4</option>
+        <option value="table9">Запрос5</option>
+    </select>
+
+    <div id="table1">
+        <h3>Континеты</h3>
+        {{ create_table(continent_body, continent_head) }}
+    </div>
+    <div id="table2" style="display: none;">
+        <h3>Страны</h3>
+        {{ create_table(country_body, country_head) }}
+    </div>
+    <div id="table3" style="display: none;">
+        <h3>Аэропорты</h3>
+        {{ create_table(airport_body, airport_head) }}
+    </div>
+    <div id="table4" style="display: none;">
+        <h3>Пассажиры</h3>
+        {{ create_table(passanger_body, passanger_head) }}
+    </div>
+    <div id="table5" style="display: none;">
+        <h3>Запрос1 Пассажиры + Страна + Континент, только из Европы, возраст по возрастанию</h3>
+        {{ create_table(zapr1_body, zapr1_head) }}
+    </div>
+    <div id="table6" style="display: none;">
+        <h3>Запрос2  Пассажиры + Страна + Континент, Имя и фамилия сложену в одну строчку</h3>
+        {{ create_table(zapr2_body, zapr2_head) }}
+    </div>
+    <div id="table7" style="display: none;">
+        <h3>Запрос3 Срединй Макс и Мин возраст пассажиров по Континентам</h3>
+        {{ create_table(zapr3_body, zapr3_head) }}
+    </div>
+    <div id="table8" style="display: none;">
+        <h3>Запрос4 Фильтр по полу(муж), затем фильтрация по общему количетсву(>6000) </h3>
+        {{ create_table(zapr4_body, zapr4_head) }}
+    </div>
+        <div id="table9" style="display: none;">
+        <h3>Запрос5 Запрос на средний возраст, затем фильтрация пассжиров большего возраста</h3>
+        {{ create_table(zapr5_body, zapr5_head) }}
+    </div>
+
+    <script>
+        function showTable(id) {
+            document.getElementById('table1').style.display = 'none';
+            document.getElementById('table2').style.display = 'none';
+            document.getElementById('table3').style.display = 'none';
+            document.getElementById('table4').style.display = 'none';
+            document.getElementById('table5').style.display = 'none';
+            document.getElementById('table6').style.display = 'none';
+            document.getElementById('table7').style.display = 'none';
+            document.getElementById('table8').style.display = 'none';
+            document.getElementById('table9').style.display = 'none';
+            if (id) {
+                document.getElementById(id).style.display = 'block';
+            }
+        }
+    </script>
+
+</body>
+</html>

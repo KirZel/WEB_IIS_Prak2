@@ -1,0 +1,236 @@
+﻿Airport Country Code,Country Name,Airport Continent
+US,United States,NAM
+CA,Canada,NAM
+FR,France,EU
+BR,Brazil,SAM
+GB,United Kingdom,EU
+IT,Italy,EU
+MX,Mexico,NAM
+PA,Panama,NAM
+PK,Pakistan,AS
+AU,Australia,OC
+ZA,South Africa,AF
+VE,"Venezuela, Bolivarian Republic of",SAM
+CN,China,AS
+MG,Madagascar,AF
+CO,Colombia,SAM
+MR,Mauritania,AF
+MM,Myanmar,AS
+CG,Congo,AF
+ZM,Zambia,AF
+WS,Samoa,OC
+NC,New Caledonia,OC
+GQ,Equatorial Guinea,AF
+PG,Papua New Guinea,OC
+BS,Bahamas,NAM
+ID,Indonesia,AS
+RU,Russian Federation,AS
+BO,"Bolivia, Plurinational State of",SAM
+KE,Kenya,AF
+BF,Burkina Faso,AF
+GT,Guatemala,NAM
+TW,"Taiwan, Province of China",AS
+IN,India,AS
+NO,Norway,EU
+CR,Costa Rica,NAM
+PT,Portugal,EU
+LK,Sri Lanka,AS
+PF,French Polynesia,OC
+MZ,Mozambique,AF
+DZ,Algeria,AF
+NP,Nepal,AS
+BG,Bulgaria,EU
+IR,"Iran, Islamic Republic of",AS
+HN,Honduras,NAM
+SD,Sudan,AF
+JP,Japan,AS
+DO,Dominican Republic,NAM
+IS,Iceland,EU
+VN,Viet Nam,AS
+SY,Syrian Arab Republic,AS
+RO,Romania,EU
+KY,Cayman Islands,NAM
+DE,Germany,EU
+SK,Slovakia,EU
+BW,Botswana,AF
+SA,Saudi Arabia,AS
+EC,Ecuador,SAM
+CM,Cameroon,AF
+MN,Mongolia,AS
+DM,Dominica,NAM
+PY,Paraguay,SAM
+IL,Israel,AS
+HR,Croatia,EU
+AR,Argentina,SAM
+VU,Vanuatu,OC
+NZ,New Zealand,OC
+CD,"Congo, The Democratic Republic of the",AF
+UA,Ukraine,EU
+SE,Sweden,EU
+NI,Nicaragua,NAM
+MY,Malaysia,AS
+ET,Ethiopia,AF
+PL,Poland,EU
+CU,Cuba,NAM
+ES,Spain,EU
+KH,Cambodia,AS
+OM,Oman,AS
+PE,Peru,SAM
+GY,Guyana,SAM
+UY,Uruguay,SAM
+MA,Morocco,AF
+EE,Estonia,EU
+KW,Kuwait,AS
+GR,Greece,EU
+SN,Senegal,AF
+GA,Gabon,AF
+SO,Somalia,AF
+CI,Côte d'Ivoire,AF
+FK,Falkland Islands (Malvinas),SAM
+SB,Solomon Islands,OC
+ZW,Zimbabwe,AF
+GD,Grenada,NAM
+CL,Chile,SAM
+VI,"Virgin Islands, U.S.",NAM
+MH,Marshall Islands,OC
+JM,Jamaica,NAM
+PH,Philippines,AS
+SR,Suriname,SAM
+PR,Puerto Rico,NAM
+WF,Wallis and Futuna,OC
+TN,Tunisia,AF
+TR,Turkey,AS
+HU,Hungary,EU
+TZ,"Tanzania, United Republic of",AF
+SI,Slovenia,EU
+TO,Tonga,OC
+AO,Angola,AF
+AF,Afghanistan,AS
+LS,Lesotho,AF
+EG,Egypt,AF
+LY,Libya,AF
+MW,Malawi,AF
+CV,Cabo Verde,AF
+NL,Netherlands,EU
+MO,Macao,AS
+LR,Liberia,AF
+KI,Kiribati,OC
+TH,Thailand,AS
+LA,Lao People's Democratic Republic,AS
+MP,Northern Mariana Islands,OC
+CH,Switzerland,EU
+AT,Austria,EU
+TG,Togo,AF
+AZ,Azerbaijan,AS
+NF,Norfolk Island,OC
+YE,Yemen,AS
+JO,Jordan,AS
+NG,Nigeria,AF
+BZ,Belize,NAM
+UG,Uganda,AF
+RW,Rwanda,AF
+MV,Maldives,AS
+KR,"Korea, Republic of",AS
+FO,Faroe Islands,EU
+LT,Lithuania,EU
+FM,"Micronesia, Federated States of",OC
+FI,Finland,EU
+UM,United States Minor Outlying Islands,OC
+ER,Eritrea,AF
+TL,Timor-Leste,AS
+FJ,Fiji,OC
+EH,Western Sahara,AF
+DK,Denmark,EU
+BD,Bangladesh,AS
+BY,Belarus,EU
+TM,Turkmenistan,AS
+MF,Saint Martin (French part),NAM
+PS,"Palestine, State of",AS
+CY,Cyprus,AS
+TV,Tuvalu,OC
+CZ,Czechia,EU
+CF,Central African Republic,AF
+NR,Nauru,OC
+AG,Antigua and Barbuda,NAM
+SS,South Sudan,AF
+GL,Greenland,EU
+DJ,Djibouti,AF
+BE,Belgium,EU
+IQ,Iraq,AS
+SL,Sierra Leone,AF
+LC,Saint Lucia,NAM
+MT,Malta,EU
+TD,Chad,AF
+MK,North Macedonia,EU
+MD,"Moldova, Republic of",EU
+BA,Bosnia and Herzegovina,EU
+UZ,Uzbekistan,AS
+BI,Burundi,AF
+QA,Qatar,AS
+AE,United Arab Emirates,AS
+RE,Réunion,AF
+KZ,Kazakhstan,AS
+SH,"Saint Helena, Ascension and Tristan da Cunha",AF
+IE,Ireland,EU
+TC,Turks and Caicos Islands,NAM
+KN,Saint Kitts and Nevis,NAM
+ST,Sao Tome and Principe,AF
+CK,Cook Islands,OC
+GN,Guinea,AF
+SZ,Eswatini,AF
+GP,Guadeloupe,NAM
+KG,Kyrgyzstan,AS
+BM,Bermuda,NAM
+GF,French Guiana,SAM
+AS,American Samoa,OC
+HK,Hong Kong,AS
+VG,"Virgin Islands, British",NAM
+BJ,Benin,AF
+HT,Haiti,NAM
+GW,Guinea-Bissau,AF
+AM,Armenia,AS
+SV,El Salvador,NAM
+GU,Guam,OC
+ML,Mali,AF
+SG,Singapore,AS
+CC,Cocos (Keeling) Islands,AS
+GM,Gambia,AF
+ME,Montenegro,EU
+NE,Niger,AF
+BQ,"Bonaire, Sint Eustatius and Saba",NAM
+LU,Luxembourg,EU
+VC,Saint Vincent and the Grenadines,NAM
+KM,Comoros,AF
+BL,Saint Barthélemy,NAM
+TJ,Tajikistan,AS
+SC,Seychelles,AF
+GH,Ghana,AF
+MU,Mauritius,AF
+NU,Niue,OC
+BT,Bhutan,AS
+LV,Latvia,EU
+TT,Trinidad and Tobago,NAM
+AI,Anguilla,NAM
+IM,Isle of Man,EU
+LB,Lebanon,AS
+RS,Serbia,EU
+GG,Guernsey,EU
+GE,Georgia,AS
+CX,Christmas Island,AS
+PM,Saint Pierre and Miquelon,NAM
+YT,Mayotte,AF
+BN,Brunei Darussalam,AS
+JE,Jersey,EU
+KP,"Korea, Democratic People's Republic of",AS
+GI,Gibraltar,EU
+AD,Andorra,EU
+BH,Bahrain,AS
+BB,Barbados,NAM
+SX,Sint Maarten (Dutch part),NAM
+IO,British Indian Ocean Territory,AS
+MQ,Martinique,NAM
+AL,Albania,EU
+MS,Montserrat,NAM
+MC,Monaco,EU
+AW,Aruba,NAM
+PW,Palau,OC
